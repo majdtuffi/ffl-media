@@ -48,7 +48,7 @@ CSS='''
 '''
 BODY='''
 <div class="abs c h" style="top:{ht}px">Order a car like<br>you order <i>dinner.</i></div>
-<div class="abs ph" style="left:90px;right:90px;top:{pt}px">
+<div class="abs ph" style="left:90px;right:90px;top:{pt}px;transform:scale({sc});transform-origin:50% 0">
 <div class="tb"><b>Your order</b><span>ON THE WAY</span></div>
 <div class="eta"><small>AT YOUR HOTEL IN DUBAI FROM</small><b>20 <em>minutes</em></b></div>
 <div class="tr"><div class="ln"><i></i></div><div class="dot" style="left:0"></div><div class="dot" style="left:31%"></div><div class="car">'''+CAR+'''</div><div class="dot off" style="right:0"></div></div>
@@ -57,9 +57,9 @@ BODY='''
 <div class="abs c s" style="top:{st}px">Book online in minutes{extra}</div>
 <div class="abs c d" style="top:{dt}px"><span style="font-size:{ds}px">{DOM}</span></div>
 '''
-def mk(n,H,ht,pt,st,dt,ds,extra):
-    b=BODY
+def mk(n,H,ht,pt,st,dt,ds,extra,sc=1):
+    b=BODY.replace('{sc}',str(sc))
     for k,v in dict(ht=ht,pt=pt,st=st,dt=dt,ds=ds,extra=extra).items(): b=b.replace('{'+k+'}',str(v))
     page(n,'en',CSS,b,H)
 mk('feed',1350,70,300,1120,1200,92,'')
-mk('story',1920,250,520,1400,1560,104,'<span>Luxury &amp; sports cars · Prices include VAT</span>')
+mk('story',1920,250,490,-500,1168,80,'',0.79)
