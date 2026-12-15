@@ -1,6 +1,6 @@
 import sys,asyncio
 from playwright.async_api import async_playwright
-names=sys.argv[1:] or ['s1','s2','s3','s4','s5','s6','s7','p1','p2']
+names=sys.argv[1:] or ['s1','s2','s3','s4','s5','s6','s7','p1','p2','s1e','s2a','s3a','s4e','s5a','s6e','s7e']
 async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch()
