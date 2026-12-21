@@ -5,7 +5,7 @@ async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch()
         for n in names:
-            H=1350 if n[0] in 'pq' else 1920
+            H=1350 if (n[0] in 'pq' or n in ('x1','x2')) else 1920
             pg=await b.new_page(viewport={'width':1080,'height':H})
             await pg.goto(f'file:///home/claude/work/w6/f/{n}.html'); await pg.evaluate('document.fonts.ready'); await pg.wait_for_timeout(400)
             await pg.screenshot(path=f'out/{n}.png'); await pg.close()
