@@ -197,3 +197,31 @@ page('v1','ar',BASE+'''
 <div class="abs p p2"><div class="lb"><b>لامبورغيني أوروس</b><span>LAMBORGHINI URUS</span></div></div>
 <div class="abs c ct">رد علينا باختيارك 👇</div>
 '''+sig(140))
+
+# ---------- n2 AR Sun: NYE fireworks guide, REAL photo (replaces n1, owner: "مبينة كتير AI")
+page('n2','ar',BASE+'''
+.sl{background:#0a0b0f}
+.glow{left:-200px;right:-200px;top:-260px;height:900px;background:radial-gradient(ellipse at 50% 40%,rgba(231,197,107,.16) 0,rgba(231,197,107,0) 62%)}
+.ph{left:50px;right:50px;top:240px;height:470px;border-radius:34px;background:url(m_cullinan.jpg) 46% 50%/cover no-repeat;box-shadow:0 24px 60px rgba(0,0,0,.6)}
+.ey{top:742px;font-size:31px;line-height:1.6}
+.hl{top:792px;font-size:72px;font-weight:900;line-height:1.5;color:#fff}
+.ls{left:70px;right:70px;top:926px}
+.rw{display:flex;align-items:center;gap:30px;padding:9px 0 15px;border-top:1.5px solid rgba(255,255,255,.14);background:none;border-left:0;border-right:0;border-bottom:0;border-radius:0;margin:0;backdrop-filter:none;justify-content:flex-start}
+.rw:first-child{border-top:0}
+.rw em{flex:none;width:76px;height:76px;border-radius:50%;border:2.5px solid #E7C56B;color:#E7C56B;font-style:normal;font-weight:800;font-size:38px;line-height:1;display:flex;align-items:center;justify-content:center;padding-bottom:10px}
+.rw b{display:block;font-size:44px;font-weight:900;line-height:1.5;color:#fff}
+.rw span{display:block;font-size:29px;font-weight:600;line-height:1.55;color:#b9bdc9}
+.tp{top:1508px;font-size:32px;font-weight:700;line-height:1.6;color:#E7C56B}
+''','''
+<div class="abs glow"></div>
+<div class="abs ph"></div>
+<div class="abs c ey">ليلة رأس السنة ٢٠٢٧ في دبي</div>
+<div class="abs c hl">وين تشوف الألعاب النارية؟</div>
+<div class="abs ls">
+<div class="rw"><em>١</em><div><b>برج خليفة</b><span>داون تاون دبي</span></div></div>
+<div class="rw"><em>٢</em><div><b>برج العرب</b><span>شوفها ببلاش من شاطئ أم سقيم</span></div></div>
+<div class="rw"><em>٣</em><div><b>القرية العالمية</b><span>أكثر من عرض بالليلة</span></div></div>
+<div class="rw"><em>٤</em><div><b>السيف</b><span>على خور دبي</span></div></div>
+</div>
+<div class="abs c tp">تحرّك بدري.. الزحمة تبدأ قبل العرض بساعات</div>
+'''+sig())
