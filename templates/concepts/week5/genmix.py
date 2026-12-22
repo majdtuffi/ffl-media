@@ -120,7 +120,7 @@ spot('k1','ar','m_bentley.jpg','59% 50%',660,780,'''
 <div class="abs c hl">بنتلي</div>
 <div class="abs c md">CONTINENTAL GTC</div>
 <div class="abs ln"></div>
-<div class="abs c tg">السقف مفتوح.. وشتا دبي يكمّل الباقي</div>
+<div class="abs c tg">سقفها ينفتح.. وشتا دبي يكمّل الباقي</div>
 ''',AR_SPOT)
 # s3 AR Mon: Range Rover
 spot('k3','ar','m_rr.jpg','48% 62%',640,880,'''
