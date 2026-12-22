@@ -130,19 +130,19 @@ spot('k3','ar','m_rr.jpg','48% 62%',640,880,'''
 <div class="abs ln"></div>
 <div class="abs c tg">هيبة.. بدون ما ترفع صوتها</div>
 ''',AR_SPOT)
-# s2 EN Sun: Urus
-spot('k2','en','m_urus.jpg','44% 70%',610,880,'''
+# s2 EN Sun: Lamborghini Revuelto (replaces Urus - owner: same yellow Urus posted too often)
+spot('k2','en','m_rev.jpg','50% 50%',640,860,'''
 <div class="abs c ey">CAR OF THE DAY</div>
 <div class="abs c md">LAMBORGHINI</div>
-<div class="abs c hl">Urus</div>
+<div class="abs c hl">Revuelto</div>
 <div class="abs ln"></div>
-<div class="abs c tg">Hard to miss. Harder to give back.</div>
+<div class="abs c tg">Twelve cylinders. Three electric motors.<br>Zero subtlety.</div>
 ''','''
 .ey{top:252px;font-family:Plex;font-weight:600;font-size:26px;letter-spacing:9px;padding-left:9px}
-.md{top:318px;font-family:Inter;font-size:34px;font-weight:600;letter-spacing:12px;padding-left:12px;color:rgba(255,255,255,.75)}
-.hl{top:356px;font-family:Playfair;font-weight:900;font-size:190px;line-height:1;letter-spacing:-3px;color:#fff}
-.ln{top:582px}
-.tg{top:1516px;font-family:Playfair;font-style:italic;font-weight:700;font-size:52px;color:#fff}
+.md{top:322px;font-family:Inter;font-size:34px;font-weight:600;letter-spacing:12px;padding-left:12px;color:rgba(255,255,255,.75)}
+.hl{top:382px;font-family:Playfair;font-weight:900;font-size:168px;line-height:1;letter-spacing:-3px;color:#fff}
+.ln{top:598px}
+.tg{top:1476px;font-family:Playfair;font-style:italic;font-weight:700;font-size:48px;line-height:1.4;color:#fff}
 ''')
 
 # ---------- t1 EN Thu: three steps (Porsche 911)
@@ -174,27 +174,27 @@ page('t1','en','''
 <div class="abs sig">{DOM}<u></u><span class="wa">WhatsApp +971 50 501 3635</span></div>
 ''')
 
-# ---------- v1 AR Fri: this or that (Ferrari vs Urus)
+# ---------- v1 AR Fri: this or that (Ferrari 296 vs McLaren Artura) - spacing fixed 23 Dec
 page('v1','ar',BASE+'''
 .sl{background:#0a0b0f}
-.ey{top:244px;font-size:32px;line-height:1.6}
-.hl{top:294px;font-size:84px;font-weight:900;line-height:1.5;color:#fff}
-.p{left:50px;right:50px;height:540px;border-radius:34px;background-size:cover;overflow:hidden}
-.p1{top:452px;background-image:url(m_ferrari.jpg);background-position:52% 60%}
-.p2{top:1032px;background-image:url(m_urus.jpg);background-position:44% 72%}
-.p:after{content:"";position:absolute;left:0;right:0;bottom:0;height:220px;background:linear-gradient(0deg,rgba(0,0,0,.78),rgba(0,0,0,0))}
-.lb{position:absolute;right:36px;bottom:22px;z-index:2;text-align:right}
+.ey{top:236px;font-size:32px;line-height:1.6}
+.hl{top:282px;font-size:84px;font-weight:900;line-height:1.5;color:#fff}
+.p{left:50px;right:50px;height:500px;border-radius:34px;background-size:cover;overflow:hidden}
+.p1{top:470px;background-image:url(m_ferrari.jpg);background-position:52% 60%}
+.p2{top:1040px;background-image:url(m_artura.jpg);background-position:50% 30%}
+.p:after{content:"";position:absolute;left:0;right:0;bottom:0;height:250px;background:linear-gradient(0deg,rgba(0,0,0,.85),rgba(0,0,0,0))}
+.lb{position:absolute;right:38px;bottom:30px;z-index:2;text-align:right}
 .lb b{display:block;font-size:50px;font-weight:900;line-height:1.5;color:#fff}
-.lb span{display:block;font-family:Inter;direction:ltr;font-size:24px;font-weight:600;letter-spacing:6px;color:#E7C56B}
-.or{left:450px;top:922px;width:180px;height:180px;border-radius:50%;background:#E7C56B;color:#0a0b0f;display:flex;align-items:center;justify-content:center;font-size:58px;font-weight:900;line-height:1;padding-bottom:14px;border:10px solid #0a0b0f;z-index:3}
-.ct{top:1590px;font-size:36px;font-weight:700;line-height:1.6;color:#fff}
-.sig{top:1680px}
+.lb span{display:block;margin-top:14px;font-family:Inter;direction:ltr;font-size:24px;font-weight:600;line-height:1.3;letter-spacing:6px;color:#E7C56B}
+.or{left:455px;top:920px;width:170px;height:170px;border-radius:50%;background:#E7C56B;color:#0a0b0f;display:flex;align-items:center;justify-content:center;font-size:56px;font-weight:900;line-height:1;padding-bottom:14px;border:10px solid #0a0b0f;z-index:3}
+.ct{top:1574px;font-size:36px;font-weight:700;line-height:1.6;color:#fff}
+.sig{top:1676px}
 ''','''
 <div class="abs c ey">سؤال الويكند</div>
 <div class="abs c hl">أي وحدة تختار؟</div>
 <div class="abs p p1"><div class="lb"><b>فيراري 296</b><span>FERRARI 296</span></div></div>
 <div class="abs or">ولا</div>
-<div class="abs p p2"><div class="lb"><b>لامبورغيني أوروس</b><span>LAMBORGHINI URUS</span></div></div>
+<div class="abs p p2"><div class="lb"><b>مكلارين أرتورا</b><span>McLAREN ARTURA</span></div></div>
 <div class="abs c ct">رد علينا باختيارك 👇</div>
 '''+sig(140))
 
@@ -225,3 +225,66 @@ page('n2','ar',BASE+'''
 </div>
 <div class="abs c tp">تحرّك بدري.. الزحمة تبدأ قبل العرض بساعات</div>
 '''+sig())
+
+# ---------- n3 AR Sun: NYE as a Dubai road gantry (owner rejected n1 "too AI" and n2 "plain list"); real G63 photo
+ARW='<svg viewBox="0 0 100 100" class="aw" style="transform:rotate(%ddeg)"><path d="M50 6 L88 48 H64 V94 H36 V48 H12 Z" fill="#fff"/></svg>'
+def dest(ar,en,rot): return f'<div class="ds">{ARW%rot}<div><b>{ar}</b><i>{en}</i></div></div>'
+page('n3','ar',BASE+'''
+.bg{background-image:url(m_road27.jpg)}
+.tp{left:0;right:0;top:0;height:420px;background:linear-gradient(180deg,rgba(6,8,20,.55),rgba(6,8,20,0))}
+.gb{height:640px;background:linear-gradient(0deg,rgba(6,7,11,.96) 0%,rgba(6,7,11,.86) 40%,rgba(6,7,11,0) 100%)}
+.tr{left:-10px;right:-10px;top:222px;height:70px;filter:drop-shadow(0 10px 14px rgba(0,0,0,.45))}
+.post{top:286px;width:16px;height:520px;background:linear-gradient(90deg,#4a505a,#9aa1ab 45%,#5a606a);box-shadow:0 0 0 1px rgba(0,0,0,.25)}
+.pn{border-radius:20px;box-shadow:0 18px 34px rgba(0,0,0,.5),0 2px 0 rgba(255,255,255,.18) inset;overflow:hidden}
+.pn:before{content:"";position:absolute;left:9px;top:9px;right:9px;bottom:9px;border:5px solid #fff;border-radius:13px}
+.pn:after{content:"";position:absolute;left:0;top:0;right:0;bottom:0;background:linear-gradient(118deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,0) 38%,rgba(0,0,0,.12) 100%)}
+.blue{background:linear-gradient(180deg,#1d5fc4 0%,#124a9f 100%)}
+.brown{background:linear-gradient(180deg,#8a5426 0%,#6c3f1a 100%)}
+.pa{left:402px;top:306px;width:638px;height:226px}
+.pb{left:40px;top:306px;width:338px;height:226px}
+.pc{left:40px;top:556px;width:1000px;height:262px}
+.in{position:absolute;left:0;top:0;right:0;bottom:0;z-index:2;color:#fff}
+.aw{display:block;flex:none}
+.pa .in{display:flex;align-items:center;justify-content:space-between;padding:0 50px 0 46px;direction:rtl}
+.pa .aw{width:128px;height:128px}
+.pa b{display:block;font-size:46px;font-weight:800;line-height:1.5;text-align:right}
+.pa em{display:block;font-style:normal;font-size:118px;font-weight:900;line-height:1.25;text-align:right;margin-top:-22px}
+.pb .tab{position:absolute;left:9px;right:9px;top:9px;height:64px;background:#F7C81E;border-radius:8px 8px 0 0;color:#111;display:flex;align-items:center;justify-content:center;gap:16px;direction:rtl;font-weight:900;font-size:30px;line-height:1;padding-bottom:8px}
+.pb .tab i{font-family:Inter;font-style:normal;font-weight:800;font-size:25px;letter-spacing:1px;direction:ltr;padding-top:8px}
+.pb .bd{position:absolute;left:0;right:0;top:80px;bottom:0;display:flex;align-items:center;justify-content:space-between;padding:0 34px 6px 30px;direction:rtl}
+.pb .aw{width:74px;height:74px}
+.pb b{display:block;font-size:34px;font-weight:800;line-height:1.5;text-align:right}
+.pb em{display:block;font-style:normal;font-size:60px;font-weight:900;line-height:1.25;text-align:right;margin-top:-10px}
+.pc .in{display:flex;direction:rtl;align-items:stretch;padding:9px}
+.pc .hd{flex:none;width:292px;display:flex;flex-direction:column;align-items:center;justify-content:center;border-left:5px solid #fff;padding-bottom:6px}
+.pc .hd svg{width:96px;height:96px;display:block}
+.pc .hd b{display:block;font-size:33px;font-weight:900;line-height:1.5;margin-top:8px}
+.pc .hd i{display:block;font-family:Inter;font-style:normal;font-weight:700;font-size:20px;letter-spacing:4px;line-height:1.3;margin-top:6px;direction:ltr}
+.pc .gr{flex:1;display:grid;grid-template-columns:1.12fr 1fr;grid-template-rows:1fr 1fr;padding:6px 24px 8px 14px;column-gap:8px}
+.ds{display:flex;align-items:center;gap:16px;direction:rtl}
+.ds .aw{width:48px;height:48px}
+.ds b{display:block;font-size:36px;font-weight:800;line-height:1.5;white-space:nowrap}
+.ds i{display:block;font-family:Inter;font-style:normal;font-weight:600;font-size:19px;letter-spacing:2.5px;line-height:1.3;margin-top:4px;direction:ltr;text-align:right;opacity:.92}
+.hl{top:1420px;font-size:88px;font-weight:900;line-height:1.5;color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.6)}
+.sb{top:1588px;font-size:35px;font-weight:700;line-height:1.6;color:#E7C56B}
+.sig{top:1690px}
+''','''
+<div class="abs bg"></div><div class="abs tp"></div><div class="abs gb"></div>
+<div class="abs post" style="left:150px"></div><div class="abs post" style="left:914px"></div>
+<svg class="abs tr" viewBox="0 0 1100 70" preserveAspectRatio="none">
+<defs><linearGradient id="st" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b3b9c2"/><stop offset=".5" stop-color="#7c838d"/><stop offset="1" stop-color="#4d535c"/></linearGradient>
+<pattern id="lt" width="70" height="70" patternUnits="userSpaceOnUse"><path d="M0 62 L35 8 L70 62" fill="none" stroke="#6d747e" stroke-width="5"/><path d="M35 8 V62" stroke="#5d646e" stroke-width="3"/></pattern></defs>
+<rect x="0" y="6" width="1100" height="58" fill="url(#lt)"/>
+<rect x="0" y="0" width="1100" height="11" fill="url(#st)"/><rect x="0" y="59" width="1100" height="11" fill="url(#st)"/>
+</svg>
+<div class="abs pn blue pa"><div class="in"><div><b>السنة الجديدة</b><em>٢٠٢٧</em></div>'''+ARW%0+'''</div></div>
+<div class="abs pn blue pb"><div class="in"><div class="tab">مخرج ٣١<i>EXIT 31</i></div><div class="bd"><div><b>وداعاً</b><em>٢٠٢٦</em></div>'''+ARW%-45+'''</div></div></div>
+<div class="abs pn brown pc"><div class="in">
+<div class="hd"><svg viewBox="0 0 100 100"><g stroke="#fff" stroke-width="6.5" stroke-linecap="round" fill="none">
+<path d="M50 50 V14 M50 50 L75 25 M50 50 H86 M50 50 L75 75 M50 50 V86 M50 50 L25 75 M50 50 H14 M50 50 L25 25" stroke-dasharray="14 9" stroke-dashoffset="-12"/></g>
+<circle cx="50" cy="50" r="5" fill="#fff"/></svg><b>الألعاب النارية</b><i>FIREWORKS</i></div>
+<div class="gr">'''+dest('برج خليفة','BURJ KHALIFA',0)+dest('برج العرب','BURJ AL ARAB',-90)+dest('القرية العالمية','GLOBAL VILLAGE',90)+dest('السيف','AL SEEF',45)+'''</div>
+</div></div>
+<div class="abs c hl">ادخل ٢٠٢٧ صح</div>
+<div class="abs c sb">احجز سيارة ليلة رأس السنة من الحين</div>
+'''+sig(140))
