@@ -449,3 +449,26 @@ page('p3','en','''
 <div class="abs c ft plex">MERCEDES-AMG G 63</div>
 <div class="abs c big">The one everyone asks for.</div>
 '''+SIG,1350)
+
+# e4b EN Sat 2 Jan: replaces the text-only "Menu" (owner 29 Dec: cars first) - same facts over a real Porsche 911 photo
+CHK='<svg viewBox="0 0 24 24" width="34" height="34"><path d="M5 12.5l4.5 4.5L19 7.5" fill="none" stroke="#0a0b0f" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg>'
+def inc(b,p): return f'<div class="r"><div class="k">{CHK}</div><div><b>{b}</b><p>{p}</p></div></div>'
+page('e4b','en','''
+.sl{background:#08090d}
+.ph{left:0;top:0;width:1080px;height:1250px;background:url(m_porsche.jpg) -205px -130px/1380px 1380px no-repeat}
+.ph:after{content:"";position:absolute;left:0;top:0;right:0;bottom:0;background:linear-gradient(180deg,rgba(8,9,13,.92) 0%,rgba(8,9,13,.74) 26%,rgba(8,9,13,0) 42%,rgba(8,9,13,0) 74%,#08090d 99%)}
+.ey{top:252px}
+.hl{top:300px;font-family:Playfair;font-weight:900;font-size:104px;line-height:1.15}
+.rs{left:80px;right:70px;top:1090px}
+.r{display:flex;align-items:center;gap:30px;height:128px;border-bottom:1.5px solid rgba(255,255,255,.12)}
+.r:last-child{border-bottom:0}
+.k{flex:none;width:58px;height:58px;border-radius:50%;background:#E7C56B;display:flex;align-items:center;justify-content:center}
+.r b{display:block;font-size:42px;font-weight:800;line-height:1.25}
+.r p{font-size:27px;line-height:1.4;color:rgba(255,255,255,.7);margin-top:6px}
+.sig{top:1696px}
+''','''
+<div class="abs ph"></div>
+<div class="abs c ey plex">WITH EVERY RENTAL</div>
+<div class="abs c hl">It's all included.</div>
+<div class="abs rs">'''+inc('Free delivery','To your hotel, your home or DXB')+inc('Insurance included','Basic cover with every rental')+inc('Free collection','Anywhere in Dubai, when you are done')+inc('No deposit','Just pick the car and go')+'''</div>
+'''+SIG)
