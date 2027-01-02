@@ -78,3 +78,19 @@ hero('e6','en','m_bentayga.jpg',1700,956,-310,450,956,0,'STAYING A WHILE?','Rent
 # TUE 12
 hero('a7','ar','m_ghost_int.jpg',1500,1000,-210,430,1000,0,'رولز رويس غوست','من جوّا أحلى','<p>اللي تشوفه بالصورة.. هو اللي يوصلك</p>',1450,100)
 hero('e7','en','m_rev.jpg',2000,1125,-470,520,860,-170,'LAMBORGHINI REVUELTO','Some Tuesdays<br>need a V12.','<p>Delivered to your door in Dubai.</p>',1390,88)
+
+# d1: prayer story for the UAE, 2 Jan 2027 (regional attacks; owner request). No car, no CTA, logo only.
+page('d1','ar','''
+.sl{background:radial-gradient(1100px 1000px at 50% 42%,#14203a 0%,#0a0f1e 55%,#05070d 100%)}
+.ln{left:440px;top:520px;width:200px;height:2px;background:linear-gradient(90deg,rgba(231,197,107,0),#E7C56B,rgba(231,197,107,0))}
+.l2{top:1256px}
+.d1{top:590px;font-family:Amiri;font-weight:700;font-size:118px;line-height:1.7;color:#fff}
+.d2{top:1010px;font-family:Amiri;font-weight:400;font-size:62px;line-height:1.8;color:#E7C56B}
+.lg{left:0;right:0;top:1640px;display:flex;justify-content:center}
+''','''
+<div class="abs ln"></div>
+<div class="abs c d1">اللهم اجعل هذا البلد<br>آمناً مطمئناً</div>
+<div class="abs c d2">واحفظ الإمارات وأهلها<br>وكل من على أرضها</div>
+<div class="abs ln l2"></div>
+<div class="abs lg"><img src="logo.png" width="170"></div>
+''')
