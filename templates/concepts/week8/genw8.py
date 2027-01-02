@@ -94,3 +94,17 @@ page('d1','ar','''
 <div class="abs ln l2"></div>
 <div class="abs lg"><img src="logo.png" width="170"></div>
 ''')
+
+# d2: prayer story, light paper style the owner asked for (2 Jan 2027). No state emblem, no flag, no CTA.
+page('d2','ar','''
+.sl{background:#e8e7e5 url(paper.jpg) center/cover;color:#6a1313}
+.lg{left:0;right:0;top:560px;display:flex;justify-content:center}
+.v{top:800px;font-family:Amiri;font-weight:700;font-size:86px;line-height:1.9;color:#6a1313}
+.ln{left:470px;top:990px;width:140px;height:2px;background:#6a1313;opacity:.45}
+.d{top:1030px;font-family:Kufi;font-weight:500;font-size:44px;line-height:2;color:#6a1313}
+''','''
+<div class="abs lg"><img src="logo.png" width="230"></div>
+<div class="abs c v">﴿ رَبِّ اجْعَلْ هَٰذَا الْبَلَدَ آمِنًا ﴾</div>
+<div class="abs ln"></div>
+<div class="abs c d">اللهم احفظ دولة الإمارات، أمنها<br>وأرضها وأهلها وحدودها، من كل شرٍّ وسوء<br>وأدم عليها نعمة الأمن والأمان</div>
+''')
